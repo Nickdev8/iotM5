@@ -1,6 +1,8 @@
 #include <Arduino.h>
 #include <Servo.h>
 
+// MOST WAS DONE WITH AI!!!!
+
 // ----------------------- Pins -----------------------
 const uint8_t DATA_PIN   = 11;  // 74HC595 SER (MOSI)
 const uint8_t CLK_PIN    = 13;  // 74HC595 SRCLK (SCK)
